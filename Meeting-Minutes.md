@@ -17,7 +17,7 @@ Agenda:
 
 Actions items
 
-  - Read me - Creation of the file and Technologies
+  - Read me - Creation of the file, Team members, Technologies and Objectives
     - Written and commited by Maxim
 
   - Read me - Description and Features
