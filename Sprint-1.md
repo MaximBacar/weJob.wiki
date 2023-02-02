@@ -7,7 +7,7 @@
 ## Task Breakdown
 - Asmae Loulidi: Description of features and of the project itself, user backlog and contribution to the Sprint 1 Report
 - Muiz Madadi: Creation of Minute Meeting file and contribution to the Sprint 1 Report
-- Maxim Bacar: Creation of file, addition of technologies, details of members of the project and contribution to the Sprint 1 Report
+- Maxim Bacar: Creation of file, addition of technologies, details of members of the project, description of the objectives of the project, and contribution to the Sprint 1 Report
 - Gagan Bhogal: Description of the roles of the project, task breakdown and contribution to the Sprint 1 Report
 
 ## Next Sprint
