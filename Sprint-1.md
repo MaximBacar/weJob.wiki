@@ -1,8 +1,8 @@
 ## User Stories
-(1) As an employer, I want to be able to filter qualifications desired so that I can get recommendations for potential candidates.
-(2) As an employer, I want to have an option where I can compare candidates on the same page. 
-(3) As a webuser, I want the webapp to be responsive on any type of device, such as my computer and my phone, so that the design (screen size, platform and orientation) created remains fluid across all devices.
-(4) As a webuser, I want to be able to navigate through pages without getting stuck on a page.
+- As an employer, I want to be able to filter qualifications desired so that I can get recommendations for potential candidates.
+- As an employer, I want to have an option where I can compare candidates on the same page. 
+- As a webuser, I want the webapp to be responsive on any type of device, such as my computer and my phone, so that the design (screen size, platform and orientation) created remains fluid across all devices.
+- As a webuser, I want to be able to navigate through pages without getting stuck on a page.
 
 suggests design should respond to the user's behavior based on screen size, platform and orientation
 
