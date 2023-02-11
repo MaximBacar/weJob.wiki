@@ -3,8 +3,7 @@
 - As an employer, I want to have an option where I can compare candidates on the same page. 
 - As a webuser, I want the webapp to be responsive on any type of device, such as my computer and my phone, so that the design (screen size, platform and orientation) created remains fluid across all devices.
 - As a webuser, I want to be able to navigate through pages without getting stuck on a page.
-
-suggests design should respond to the user's behavior based on screen size, platform and orientation
+- As a webuser, I want to be able to register for the application by entering my email, my password and confirming my password.
 
 ## User Backlog
 - Complete the readMe File
@@ -16,7 +15,7 @@ suggests design should respond to the user's behavior based on screen size, plat
 - Asmae Loulidi: Description of features and of the project itself, user backlog and contribution to the Sprint 1 Report
 - Muiz Madadi: Creation of Minute Meeting file and contribution to the Sprint 1 Report
 - Maxim Bacar: Creation of file, addition of technologies, details of members of the project, description of the objectives of the project, and contribution to the Sprint 1 Report
-- Gagan Bhogal: Description of the roles of the project, task breakdown and contribution to the Sprint 1 Report
+- Gagan Bhogal: Description of the roles of the project, task breakdown, contribution to the Sprint 1 Report and user stories
 
 ## Next Sprint
 - Asmae Loulidi: Implementation of the home page, login page and research bar
