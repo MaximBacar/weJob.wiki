@@ -5,6 +5,11 @@ As a webuser, I want to be able to see job postings meeting my skills
 As a webuser, I want to be able to search for specific type of jobs or employer
 As a webuser, I want to be able to send my application to the jobs that interest me
 
+## User backlog
+
+Browsing for available postings  
+Creating and Managing Student Profile  
+
 ## Task Breakdown
 Asmae Loulidi: Implementation of the home page, login page
 Muiz Madadi: Implementation of the job feed, navigation and search bar
