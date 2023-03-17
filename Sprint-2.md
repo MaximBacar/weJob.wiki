@@ -1,10 +1,9 @@
 ## User Stories
-
-As a webuser, I want to be able to view my profile and my resume
-As a webuser, I want to be able to modify my resume and my informations
-As a webuser, I want to be able to see job postings meeting my skills
-As a webuser, I want to be able to search for specific type of jobs or employer
-As a webuser, I want to be able to send my application to the jobs that interest me
+As a webuser, I want to be able to view my profile and my resume  
+As a webuser, I want to be able to modify my resume and my informations  
+As a webuser, I want to be able to see job postings meeting my skills  
+As a webuser, I want to be able to search for specific type of jobs or employer  
+As a webuser, I want to be able to send my application to the jobs that interest me  
 
 ## User backlog
 
