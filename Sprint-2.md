@@ -1,4 +1,5 @@
 ## User Stories
+
 As a webuser, I want to be able to view my profile and my resume
 As a webuser, I want to be able to modify my resume and my informations
 As a webuser, I want to be able to see job postings meeting my skills
@@ -11,12 +12,14 @@ Browsing for available postings
 Creating and Managing Student Profile  
 
 ## Task Breakdown
+
 Asmae Loulidi: Implementation of the home page, login page
 Muiz Madadi: Implementation of the job feed, navigation and search bar
 Maxim Bacar: Implementation of the database, and the backend to access user's information and job postings
 Gagan Bhogal: Implementation of the backend, login and database access
 
 ## Test Cases 
+
 Testing requirement: Switching between pages(link to other pages of the website properly works)
 Quick description: The buttons on the navbar should redirect the client to the proper page
 Prerequisite: Front-End of the pages must be completed and the buttons on the navbar must function properly
@@ -37,6 +40,7 @@ Comments: Display message in a better way for invalid password
 
 
 ## Next Sprint
+
 Asmae Loulidi: Create the front end of the profile for the employers and implementation in front end to apply to jobs
 Muiz Madadi: Create the front end of the customization of the profile by employers and enable employers to create job postings
 Maxim Bacar: Create an algorithm to suggest new job postings, and enable the ability to apply to jobs. Implementation of the message system
