@@ -17,7 +17,22 @@
 - Gagan Bhogal: job postings backend, employer backend
 
 # Test cases
-
+##Testing requirement
+Switching between pages(link to other pages of the website properly works)
+##Quick description
+The buttons on the navbar should redirect the client to the proper page
+##Prerequisite
+Front-End of the pages must be completed and the buttons on the navbar must function properly
+##Input
+none
+##Expected output
+Redirection to other pages
+##Observed output
+Buttons redirect to expected pages
+##Verdict
+Passed
+##Comments
+Finish other pages to connect them to the navbar
 
 # Next Sprint
 - Asmae Loulidi: Messaging system UI/UX design
