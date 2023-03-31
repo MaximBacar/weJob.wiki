@@ -1,4 +1,4 @@
-## Meeting Minutes for March 17th 2023, 11:00 am
+## March 17th 2023, 11:00 am
 
 ### Location
 John Molson School of Buisness
@@ -11,7 +11,13 @@ John Molson School of Buisness
 
 ### Agenda
 
-Finishing Report for Sprint 3
+- Redesign the application
+-- New Navbar
+-- New login and home page
+
+- Enable registration and the proper login
+-- Implement session tokens
+-- Link REST API to frontend
 
 
 - Core feature 1 progress: connection of the login form between front-end and back-end
@@ -30,7 +36,7 @@ John Molson School of Buisness
 - Muiz Madadi
 
 ### Agenda
-Finishing Report for Sprint 3
+- Finishing Report for Sprint 3
 
 
 - Core feature 1 progress: connection of the login form between front-end and back-end
