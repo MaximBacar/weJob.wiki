@@ -35,7 +35,7 @@ Passed
 
 | Testing requirements | Description | Prerequisite | Input | Expected Output | Observed Output | Vertict | Comments |
 | :------------------: | :---------: | :----------: | :---: | :-------------: | :-------------: | :-----: | :------: |          
-|                      |             |              |       |                 |                 |         |          |
+| Employers can see their postings | The employer should be able to browse through the jobs he posted to the website | The user interface of the employer dashboard should be completed |       |                 |                 |         |          |
 
 
 
