@@ -17,21 +17,21 @@
 - Gagan Bhogal: job postings backend, employer backend
 
 # Test cases
-##Testing requirement
+## Testing requirement
 Switching between pages(link to other pages of the website properly works)
-##Quick description
+### Quick description
 The buttons on the navbar should redirect the client to the proper page
-##Prerequisite
+### Prerequisite
 Front-End of the pages must be completed and the buttons on the navbar must function properly
-##Input
+### Input
 none
-##Expected output
+### Expected output
 Redirection to other pages
-##Observed output
+### Observed output
 Buttons redirect to expected pages
-##Verdict
+### Verdict
 Passed
-##Comments
+### Comments
 Finish other pages to connect them to the navbar
 
 # Next Sprint
