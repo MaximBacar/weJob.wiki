@@ -33,6 +33,11 @@ Employers can see their postings
 Passed
 #### Comments
 
+| Testing requirements | Description | Prerequisite | Input | Expected Output | Observed Output | Vertict | Comments |
+| :------------------: | :---------: | :----------: | :---: | :-------------: | :-------------: | :-----: | :------: |          
+|                      |             |              |       |                 |                 |         |          |
+
+
 
 # Next Sprint
 - Asmae Loulidi: Messaging system UI/UX design
