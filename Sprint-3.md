@@ -19,7 +19,7 @@
 # Test cases
 
 # Next Sprint
-- Asmae Loulidi:
-- Muiz Madadi: 
+- Asmae Loulidi: Messaging system UI/UX design
+- Muiz Madadi: Profile frontend for cv upload
 - Maxim Bacar: CV upload system 
 - Gagan Bhogal: Messaging system backend
