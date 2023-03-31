@@ -12,12 +12,12 @@ John Molson School of Buisness
 ### Agenda
 
 - Redesign the application
--- New Navbar
--- New login and home page
+* New Navbar
+* New login and home page
 
 - Enable registration and the proper login
--- Implement session tokens
--- Link REST API to frontend
+* Implement session tokens
+* Link REST API to frontend
 
 
 - Core feature 1 progress: connection of the login form between front-end and back-end
