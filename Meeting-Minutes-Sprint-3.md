@@ -1,15 +1,15 @@
 ## Meeting Minutes for March 17th 2023, 11:00 am
 
-#### Location: John Molson School of Buisness
+### Location
+John Molson School of Buisness
 
-#### Attendees Present:
-
+### Attendees Present
 - Asmae Loulidi
 - Maxim Bacar
 - Gagan Bhogal
 - Muiz Madadi
 
-#### Agenda:
+### Agenda
 
 Finishing Report for Sprint 3
 
@@ -20,17 +20,16 @@ Finishing Report for Sprint 3
 
 ## Meeting Minutes for March 24th 2023, 11:00 am
 
-#### Location: John Molson School of Buisness
+### Location
+John Molson School of Buisness
 
-#### Attendees Present:
-
+### Attendees Present
 - Asmae Loulidi
 - Maxim Bacar
 - Gagan Bhogal
 - Muiz Madadi
 
-#### Agenda:
-
+### Agenda
 Finishing Report for Sprint 3
 
 
