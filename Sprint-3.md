@@ -24,7 +24,6 @@
 | Manage employer profile | Employers can manage their company profile | The user interface of the employer dashboard should be completed | Employer authentification | Modify the name, logo and description | Name, logo and descriptions are modified | <span style="color:green"> Passed </span> |  |
 
 
-
 # Next Sprint
 - Asmae Loulidi: Messaging system UI/UX design
 - Muiz Madadi: Profile frontend for cv upload
