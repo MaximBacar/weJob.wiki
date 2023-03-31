@@ -17,25 +17,10 @@
 - Gagan Bhogal: job postings backend, employer backend
 
 # Test cases
-### Testing requirement
-Employers can see their postings
-#### Quick description
-  The employer should be able to browse through the jobs he posted to the website
-#### Prerequisite
-  The user interface of the employer dashboard should be completed
-#### Input
-  Employer authentification
-#### Expected output
-  See all the jobs posted by the employer
-#### Observed output
-  Jobs posted by the employer
-#### Verdict
-Passed
-#### Comments
 
 | Testing requirements | Description | Prerequisite | Input | Expected Output | Observed Output | Vertict | Comments |
 | :------------------: | :---------: | :----------: | :---: | :-------------: | :-------------: | :-----: | :------: |          
-| Employers can see their postings | The employer should be able to browse through the jobs he posted to the website | The user interface of the employer dashboard should be completed |       |                 |                 |         |          |
+| Employers can see their postings | The employer should be able to browse through the jobs he posted to the website | The user interface of the employer dashboard should be completed | Employer authentification | See all the jobs posted by the employer | Jobs posted by the employer | Passed |          |
 
 
 
