@@ -17,22 +17,22 @@
 - Gagan Bhogal: job postings backend, employer backend
 
 # Test cases
-## Testing requirement
-Switching between pages(link to other pages of the website properly works)
-### Quick description
-The buttons on the navbar should redirect the client to the proper page
-### Prerequisite
-Front-End of the pages must be completed and the buttons on the navbar must function properly
-### Input
-none
-### Expected output
-Redirection to other pages
-### Observed output
-Buttons redirect to expected pages
-### Verdict
+### Testing requirement
+Employers can see their postings
+#### Quick description
+  The employer should be able to browse through the jobs he posted to the website
+#### Prerequisite
+  The user interface of the employer dashboard should be completed
+#### Input
+  Employer authentification
+#### Expected output
+  See all the jobs posted by the employer
+#### Observed output
+  Jobs posted by the employer
+#### Verdict
 Passed
-### Comments
-Finish other pages to connect them to the navbar
+#### Comments
+
 
 # Next Sprint
 - Asmae Loulidi: Messaging system UI/UX design
