@@ -20,7 +20,8 @@
 
 | Testing requirements | Description | Prerequisite | Input | Expected Output | Observed Output | Vertict | Comments |
 | :------------------: | :---------: | :----------: | :---: | :-------------: | :-------------: | :-----: | :------: |          
-| Employers can see their postings | The employer should be able to browse through the jobs he posted to the website | The user interface of the employer dashboard should be completed | Employer authentification | See all the jobs posted by the employer | Jobs posted by the employer | Passed |          |
+| Employers can see their postings | The employer should be able to browse through the jobs he posted to the website | The user interface of the employer dashboard should be completed | Employer authentification | See all the jobs posted by the employer | Jobs posted by the employer | <p style="color:green"> Passed </p> |          |
+| Manage employer profile | Employers can manage their company profile | The user interface of the employer dashboard should be completed | Employer authentification | Modify the name, logo and description | Name, logo and descriptions are modified | <p style="color:green"> Passed </p> |  |
 
 
 
